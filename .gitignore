@@ -11,3 +11,6 @@ sources/
 # système
 .DS_Store
 Thumbs.db
+
+# documents personnels
+*.pdf
